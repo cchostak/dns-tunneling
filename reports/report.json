@@ -1,0 +1,170 @@
+{
+  "summary": {
+    "total_records": 92,
+    "suspicious_records": 7,
+    "min_score": 4.0
+  },
+  "top_suspicious": [
+    {
+      "qname": "MV4GM2LMORZGC5DFEBYXKYLSORSXE3DZL5TGS3TBNZRWKLTDON.3A.tnk9gj8t.exfil.lab",
+      "score": 9.0,
+      "qtype": "TXT",
+      "client_ip": "10.0.154.50",
+      "timestamp": "2025-12-27T16:26:29.011430+00:00",
+      "session": "tnk9gj8t",
+      "decoded_payload": "exfiltrate quarterly_finance.csv"
+    },
+    {
+      "qname": "MNXW24DSMVZXGIDCMFRWW5LQEBQXEY3INF3GK4Y.widvsqjk.exfil.lab",
+      "score": 6.6,
+      "qtype": "TXT",
+      "client_ip": "10.0.148.53",
+      "timestamp": "2025-12-27T16:26:25.011430+00:00",
+      "session": "widvsqjk",
+      "decoded_payload": "compress backup archives"
+    },
+    {
+      "qname": "NVXXMZJANRQXIZLSMFWGY6JAORXSAZDCFVXG6ZDFFUYDE.tg9o2x62.exfil.lab",
+      "score": 5.97,
+      "qtype": "A",
+      "client_ip": "10.0.223.113",
+      "timestamp": "2025-12-27T16:26:22.011430+00:00",
+      "session": "tg9o2x62",
+      "decoded_payload": "move laterally to db-node-02"
+    },
+    {
+      "qname": "MR2W24BANRSGC4BAMRUXEZLDORXXE6I.6mmnlkh7.exfil.lab",
+      "score": 5.8,
+      "qtype": "TXT",
+      "client_ip": "10.0.3.246",
+      "timestamp": "2025-12-27T16:25:45.011430+00:00",
+      "session": "6mmnlkh7",
+      "decoded_payload": "dump ldap directory"
+    },
+    {
+      "qname": "NBQXE5TFON2CAYTSN53XGZLSEBRW633LNFSXG.0166k3rx.exfil.lab",
+      "score": 5.6,
+      "qtype": "TXT",
+      "client_ip": "10.0.55.97",
+      "timestamp": "2025-12-27T16:25:57.011430+00:00",
+      "session": "0166k3rx",
+      "decoded_payload": "harvest browser cookies"
+    },
+    {
+      "qname": "ON2GKYLMEBTWS5BAONZWQIDLMV4XG.7a39smj4.exfil.lab",
+      "score": 5.6,
+      "qtype": "TXT",
+      "client_ip": "10.0.192.219",
+      "timestamp": "2025-12-27T16:26:09.011430+00:00",
+      "session": "7a39smj4",
+      "decoded_payload": "steal git ssh keys"
+    },
+    {
+      "qname": "mfa.cdn.service.local",
+      "score": 4.7,
+      "qtype": "TXT",
+      "client_ip": "10.0.82.80",
+      "timestamp": "2025-12-27T16:25:51.011430+00:00",
+      "session": "local",
+      "decoded_payload": null
+    }
+  ],
+  "sessions": [
+    {
+      "session": "tnk9gj8t",
+      "queries": [
+        {
+          "qname": "MV4GM2LMORZGC5DFEBYXKYLSORSXE3DZL5TGS3TBNZRWKLTDON.3A.tnk9gj8t.exfil.lab",
+          "score": 9.0,
+          "timestamp": "2025-12-27T16:26:29.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": [
+        "exfiltrate quarterly_finance.csv"
+      ]
+    },
+    {
+      "session": "widvsqjk",
+      "queries": [
+        {
+          "qname": "MNXW24DSMVZXGIDCMFRWW5LQEBQXEY3INF3GK4Y.widvsqjk.exfil.lab",
+          "score": 6.6,
+          "timestamp": "2025-12-27T16:26:25.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": [
+        "compress backup archives"
+      ]
+    },
+    {
+      "session": "tg9o2x62",
+      "queries": [
+        {
+          "qname": "NVXXMZJANRQXIZLSMFWGY6JAORXSAZDCFVXG6ZDFFUYDE.tg9o2x62.exfil.lab",
+          "score": 5.97,
+          "timestamp": "2025-12-27T16:26:22.011430+00:00",
+          "qtype": "A"
+        }
+      ],
+      "decoded_payloads": [
+        "move laterally to db-node-02"
+      ]
+    },
+    {
+      "session": "6mmnlkh7",
+      "queries": [
+        {
+          "qname": "MR2W24BANRSGC4BAMRUXEZLDORXXE6I.6mmnlkh7.exfil.lab",
+          "score": 5.8,
+          "timestamp": "2025-12-27T16:25:45.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": [
+        "dump ldap directory"
+      ]
+    },
+    {
+      "session": "0166k3rx",
+      "queries": [
+        {
+          "qname": "NBQXE5TFON2CAYTSN53XGZLSEBRW633LNFSXG.0166k3rx.exfil.lab",
+          "score": 5.6,
+          "timestamp": "2025-12-27T16:25:57.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": [
+        "harvest browser cookies"
+      ]
+    },
+    {
+      "session": "7a39smj4",
+      "queries": [
+        {
+          "qname": "ON2GKYLMEBTWS5BAONZWQIDLMV4XG.7a39smj4.exfil.lab",
+          "score": 5.6,
+          "timestamp": "2025-12-27T16:26:09.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": [
+        "steal git ssh keys"
+      ]
+    },
+    {
+      "session": "local",
+      "queries": [
+        {
+          "qname": "mfa.cdn.service.local",
+          "score": 4.7,
+          "timestamp": "2025-12-27T16:25:51.011430+00:00",
+          "qtype": "TXT"
+        }
+      ],
+      "decoded_payloads": []
+    }
+  ]
+}

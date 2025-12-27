@@ -1,0 +1,6 @@
+exfiltrate quarterly_finance.csv
+move laterally to db-node-02
+dump ldap directory
+harvest browser cookies
+steal git ssh keys
+compress backup archives
